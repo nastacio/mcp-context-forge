@@ -89,6 +89,7 @@ dependencies = [
     "jq>=1.12.0",
     "jsonpath-ng>=1.8.0",
     "jsonschema>=4.26.0",
+    "langchain-ibm>=1.1.2",
     "Mako>=1.4.1", # Transitive pin (alembic)
     "mcp>=2.0.0",
     "mcp-types>=2.0.0",
